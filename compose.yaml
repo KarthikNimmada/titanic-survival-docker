@@ -1,0 +1,10 @@
+services:
+  titanic-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: titanic-survival-api:latest
+    container_name: titanic-survival-api
+    ports:
+      - "8001:8000"
+    restart: unless-stopped

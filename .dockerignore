@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.git/
+tests/
+model/*.joblib
+model/*.json
+data/titanic_passengers.csv
+data/age_group_summary.csv
